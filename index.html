@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>이수진 - 데이터 분석가 포트폴리오</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="bg-white dark:bg-gray-900 text-gray-900 dark:text-gray-100">
+
+    <!-- 네비게이션 헤더 -->
+    <header class="fixed top-0 left-0 right-0 bg-white dark:bg-gray-800 shadow-md z-50">
+        <nav class="max-w-5xl mx-auto px-4 py-4 flex items-center justify-between">
+            <!-- 로고/이름 -->
+            <div class="text-2xl font-bold text-blue-600">
+                <a href="#hero">이수진</a>
+            </div>
+
+            <!-- 데스크톱 네비게이션 메뉴 -->
+            <ul class="hidden md:flex space-x-6 font-medium">
+                <li><a href="#about" class="hover:text-blue-600 transition">소개</a></li>
+                <li><a href="#experience" class="hover:text-blue-600 transition">경력</a></li>
+                <li><a href="#skills" class="hover:text-blue-600 transition">기술스택</a></li>
+                <li><a href="#projects" class="hover:text-blue-600 transition">프로젝트</a></li>
+                <li><a href="#education" class="hover:text-blue-600 transition">학력</a></li>
+                <li><a href="#contact" class="hover:text-blue-600 transition">연락처</a></li>
+            </ul>
+
+            <!-- 모바일 햄버거 버튼 -->
+            <button id="mobile-menu-btn" class="md:hidden flex flex-col space-y-1 cursor-pointer">
+                <span class="w-6 h-0.5 bg-gray-900 dark:bg-white block"></span>
+                <span class="w-6 h-0.5 bg-gray-900 dark:bg-white block"></span>
+                <span class="w-6 h-0.5 bg-gray-900 dark:bg-white block"></span>
+            </button>
+        </nav>
+
+        <!-- 모바일 메뉴 -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white dark:bg-gray-800 px-4 py-4 space-y-2">
+            <a href="#about" class="block py-2 hover:text-blue-600 transition">소개</a>
+            <a href="#experience" class="block py-2 hover:text-blue-600 transition">경력</a>
+            <a href="#skills" class="block py-2 hover:text-blue-600 transition">기술스택</a>
+            <a href="#projects" class="block py-2 hover:text-blue-600 transition">프로젝트</a>
+            <a href="#education" class="block py-2 hover:text-blue-600 transition">학력</a>
+            <a href="#contact" class="block py-2 hover:text-blue-600 transition">연락처</a>
+        </div>
+    </header>
+
+    <!-- 메인 콘텐츠 -->
+    <main class="pt-20">
+
+        <!-- Hero 섹션 -->
+        <section id="hero" class="min-h-screen bg-gradient-to-br from-blue-50 to-indigo-50 dark:from-gray-800 dark:to-gray-900 flex items-center justify-center px-4">
+            <div class="max-w-2xl mx-auto text-center fade-in">
+                <!-- 프로필 사진 -->
+                <img src="https://i.pravatar.cc/300?img=47" alt="이수진 프로필 사진" class="w-32 h-32 rounded-full mx-auto mb-6 shadow-lg object-cover">
+                <h1 class="text-5xl md:text-6xl font-bold mb-4 text-gray-900 dark:text-white">
+                    안녕하세요,<br>이수진입니다
+                </h1>
+                <p class="text-xl md:text-2xl text-blue-600 mb-6 font-semibold">
+                    데이터 분석가
+                </p>
+                <p class="text-lg text-gray-700 dark:text-gray-300 mb-8 leading-relaxed">
+                    데이터 기반의 인사이트로 비즈니스 문제를 해결하는 데이터 분석가입니다.<br>
+                    Python, SQL, Tableau를 활용하여 의미 있는 분석 결과를 도출합니다.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                    <button class="bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-8 rounded-lg transition duration-300">
+                        이력서 다운로드
+                    </button>
+                    <a href="#contact" class="border-2 border-blue-600 text-blue-600 hover:bg-blue-50 dark:hover:bg-gray-700 font-bold py-3 px-8 rounded-lg transition duration-300">
+                        연락하기
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- About 섹션 -->
+        <section id="about" class="py-20 px-4 bg-white dark:bg-gray-800">
+            <div class="max-w-5xl mx-auto">
+                <h2 class="text-4xl font-bold mb-12 text-center fade-in">소개</h2>
+
+                <div class="grid md:grid-cols-2 gap-12 mb-12">
+                    <div class="fade-in">
+                        <p class="text-lg text-gray-700 dark:text-gray-300 leading-relaxed mb-6">
+                            저는 데이터를 통해 비즈니스 인사이트를 발굴하고 의사결정을 지원하는 데이터 분석가입니다.
+                            통계학적 기초 위에 Python과 SQL을 능숙하게 다루며, Tableau와 Power BI를 이용한 시각화로
+                            복잡한 데이터를 이해하기 쉬운 형태로 전달합니다.
+                        </p>
+                        <p class="text-lg text-gray-700 dark:text-gray-300 leading-relaxed">
+                            고객 행동 분석, 매출 예측, A/B 테스트 등 다양한 분석 프로젝트를 수행해왔으며,
+                            팀과의 협업을 통해 데이터 기반 문화를 구축하는 데 기여하고 있습니다.
+                        </p>
+                    </div>
+
+                    <div class="grid grid-cols-2 gap-4 fade-in">
+                        <div class="bg-blue-50 dark:bg-gray-700 p-6 rounded-lg hover:shadow-lg transition">
+                            <h3 class="font-bold text-blue-600 mb-2">분석 역량</h3>
+                            <p class="text-gray-700 dark:text-gray-300">통계, 데이터 모델링, 머신러닝</p>
+                        </div>
+                        <div class="bg-indigo-50 dark:bg-gray-700 p-6 rounded-lg hover:shadow-lg transition">
+                            <h3 class="font-bold text-indigo-600 mb-2">문제 해결</h3>
+                            <p class="text-gray-700 dark:text-gray-300">비즈니스 인사이트, 최적화</p>
+                        </div>
+                        <div class="bg-purple-50 dark:bg-gray-700 p-6 rounded-lg hover:shadow-lg transition">
+                            <h3 class="font-bold text-purple-600 mb-2">협업 능력</h3>
+                            <p class="text-gray-700 dark:text-gray-300">크로스펑셔널팀 소통</p>
+                        </div>
+                        <div class="bg-pink-50 dark:bg-gray-700 p-6 rounded-lg hover:shadow-lg transition">
+                            <h3 class="font-bold text-pink-600 mb-2">시각화 능력</h3>
+                            <p class="text-gray-700 dark:text-gray-300">대시보드, 리포팅</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 경력 섹션 -->
+        <section id="experience" class="py-20 px-4 bg-gray-50 dark:bg-gray-900">
+            <div class="max-w-5xl mx-auto">
+                <h2 class="text-4xl font-bold mb-12 text-center fade-in">경력</h2>
+
+                <div class="space-y-8">
+                    <!-- 경력 1 -->
+                    <div class="bg-white dark:bg-gray-800 p-8 rounded-lg shadow hover:shadow-lg transition fade-in">
+                        <div class="flex justify-between items-start mb-4">
+                            <div>
+                                <h3 class="text-2xl font-bold text-gray-900 dark:text-white">시니어 데이터 분석가</h3>
+                                <p class="text-blue-600 font-semibold">테크 스타트업 ABC</p>
+                            </div>
+                            <span class="text-gray-600 dark:text-gray-400">2022 - 현재</span>
+                        </div>
+                        <ul class="text-gray-700 dark:text-gray-300 space-y-2 ml-4">
+                            <li>• 고객 이탈 예측 모델 개발 및 정확도 85% 달성</li>
+                            <li>• 매출 분석 대시보드 구축으로 의사결정 속도 30% 개선</li>
+                            <li>• A/B 테스트 설계 및 분석으로 전환율 15% 증대</li>
+                            <li>• 데이터 분석팀 리더로서 팀 역량 강화 및 프로세스 개선</li>
+                        </ul>
+                    </div>
+
+                    <!-- 경력 2 -->
+                    <div class="bg-white dark:bg-gray-800 p-8 rounded-lg shadow hover:shadow-lg transition fade-in">
+                        <div class="flex justify-between items-start mb-4">
+                            <div>
+                                <h3 class="text-2xl font-bold text-gray-900 dark:text-white">데이터 분석가</h3>
+                                <p class="text-indigo-600 font-semibold">이커머스 기업 XYZ</p>
+                            </div>
+                            <span class="text-gray-600 dark:text-gray-400">2020 - 2022</span>
+                        </div>
+                        <ul class="text-gray-700 dark:text-gray-300 space-y-2 ml-4">
+                            <li>• SQL을 이용한 데이터 추출 및 정제 자동화</li>
+                            <li>• Tableau 대시보드 개발로 실시간 비즈니스 모니터링 구현</li>
+                            <li>• 고객 세분화 분석을 통한 타겟 마케팅 최적화</li>
+                            <li>• 월별 분석 리포트 작성 및 임원진 보고</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 기술스택 섹션 -->
+        <section id="skills" class="py-20 px-4 bg-white dark:bg-gray-800">
+            <div class="max-w-5xl mx-auto">
+                <h2 class="text-4xl font-bold mb-12 text-center fade-in">기술 스택</h2>
+
+                <div class="grid md:grid-cols-3 gap-8">
+                    <!-- 분석 도구 -->
+                    <div class="fade-in">
+                        <h3 class="text-2xl font-bold mb-6 text-blue-600">분석 도구</h3>
+                        <div class="flex flex-wrap gap-3">
+                            <span class="bg-blue-100 dark:bg-blue-900 text-blue-800 dark:text-blue-200 px-4 py-2 rounded-full font-semibold">Python</span>
+                            <span class="bg-blue-100 dark:bg-blue-900 text-blue-800 dark:text-blue-200 px-4 py-2 rounded-full font-semibold">SQL</span>
+                            <span class="bg-blue-100 dark:bg-blue-900 text-blue-800 dark:text-blue-200 px-4 py-2 rounded-full font-semibold">R</span>
+                            <span class="bg-blue-100 dark:bg-blue-900 text-blue-800 dark:text-blue-200 px-4 py-2 rounded-full font-semibold">Pandas</span>
+                            <span class="bg-blue-100 dark:bg-blue-900 text-blue-800 dark:text-blue-200 px-4 py-2 rounded-full font-semibold">NumPy</span>
+                        </div>
+                    </div>
+
+                    <!-- 시각화 도구 -->
+                    <div class="fade-in">
+                        <h3 class="text-2xl font-bold mb-6 text-indigo-600">시각화 도구</h3>
+                        <div class="flex flex-wrap gap-3">
+                            <span class="bg-indigo-100 dark:bg-indigo-900 text-indigo-800 dark:text-indigo-200 px-4 py-2 rounded-full font-semibold">Tableau</span>
+                            <span class="bg-indigo-100 dark:bg-indigo-900 text-indigo-800 dark:text-indigo-200 px-4 py-2 rounded-full font-semibold">Power BI</span>
+                            <span class="bg-indigo-100 dark:bg-indigo-900 text-indigo-800 dark:text-indigo-200 px-4 py-2 rounded-full font-semibold">Matplotlib</span>
+                            <span class="bg-indigo-100 dark:bg-indigo-900 text-indigo-800 dark:text-indigo-200 px-4 py-2 rounded-full font-semibold">Seaborn</span>
+                            <span class="bg-indigo-100 dark:bg-indigo-900 text-indigo-800 dark:text-indigo-200 px-4 py-2 rounded-full font-semibold">Plotly</span>
+                        </div>
+                    </div>
+
+                    <!-- 협업 도구 -->
+                    <div class="fade-in">
+                        <h3 class="text-2xl font-bold mb-6 text-purple-600">협업 도구</h3>
+                        <div class="flex flex-wrap gap-3">
+                            <span class="bg-purple-100 dark:bg-purple-900 text-purple-800 dark:text-purple-200 px-4 py-2 rounded-full font-semibold">Git</span>
+                            <span class="bg-purple-100 dark:bg-purple-900 text-purple-800 dark:text-purple-200 px-4 py-2 rounded-full font-semibold">Excel</span>
+                            <span class="bg-purple-100 dark:bg-purple-900 text-purple-800 dark:text-purple-200 px-4 py-2 rounded-full font-semibold">Jupyter</span>
+                            <span class="bg-purple-100 dark:bg-purple-900 text-purple-800 dark:text-purple-200 px-4 py-2 rounded-full font-semibold">Google Sheets</span>
+                            <span class="bg-purple-100 dark:bg-purple-900 text-purple-800 dark:text-purple-200 px-4 py-2 rounded-full font-semibold">Slack</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 프로젝트 섹션 -->
+        <section id="projects" class="py-20 px-4 bg-gray-50 dark:bg-gray-900">
+            <div class="max-w-5xl mx-auto">
+                <h2 class="text-4xl font-bold mb-12 text-center fade-in">프로젝트</h2>
+
+                <div class="grid md:grid-cols-3 gap-8">
+                    <!-- 프로젝트 1 -->
+                    <div class="bg-white dark:bg-gray-800 rounded-lg overflow-hidden shadow hover:shadow-xl transition fade-in">
+                        <img src="https://picsum.photos/seed/dashboard/600/400" alt="매출 분석 대시보드" class="w-full h-40 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold mb-2 text-gray-900 dark:text-white">매출 분석 대시보드</h3>
+                            <p class="text-gray-700 dark:text-gray-300 mb-4">
+                                실시간 매출 데이터를 시각화한 인터랙티브 대시보드. Tableau를 활용하여 의사결정 속도 개선.
+                            </p>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="text-xs bg-blue-100 dark:bg-blue-900 text-blue-800 dark:text-blue-200 px-3 py-1 rounded-full">Tableau</span>
+                                <span class="text-xs bg-blue-100 dark:bg-blue-900 text-blue-800 dark:text-blue-200 px-3 py-1 rounded-full">SQL</span>
+                                <span class="text-xs bg-blue-100 dark:bg-blue-900 text-blue-800 dark:text-blue-200 px-3 py-1 rounded-full">Python</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 프로젝트 2 -->
+                    <div class="bg-white dark:bg-gray-800 rounded-lg overflow-hidden shadow hover:shadow-xl transition fade-in">
+                        <img src="https://picsum.photos/seed/churn-model/600/400" alt="고객 이탈 예측 모델" class="w-full h-40 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold mb-2 text-gray-900 dark:text-white">고객 이탈 예측 모델</h3>
+                            <p class="text-gray-700 dark:text-gray-300 mb-4">
+                                머신러닝을 활용한 이탈 가능성 예측. 정확도 85% 달성하여 사전 대응 전략 수립.
+                            </p>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="text-xs bg-indigo-100 dark:bg-indigo-900 text-indigo-800 dark:text-indigo-200 px-3 py-1 rounded-full">Python</span>
+                                <span class="text-xs bg-indigo-100 dark:bg-indigo-900 text-indigo-800 dark:text-indigo-200 px-3 py-1 rounded-full">Scikit-learn</span>
+                                <span class="text-xs bg-indigo-100 dark:bg-indigo-900 text-indigo-800 dark:text-indigo-200 px-3 py-1 rounded-full">Pandas</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 프로젝트 3 -->
+                    <div class="bg-white dark:bg-gray-800 rounded-lg overflow-hidden shadow hover:shadow-xl transition fade-in">
+                        <img src="https://picsum.photos/seed/ab-test/600/400" alt="A/B 테스트 분석" class="w-full h-40 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold mb-2 text-gray-900 dark:text-white">A/B 테스트 분석</h3>
+                            <p class="text-gray-700 dark:text-gray-300 mb-4">
+                                UI 변경에 따른 사용자 행동 분석. 통계적 유의성 검증으로 전환율 15% 증대.
+                            </p>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="text-xs bg-purple-100 dark:bg-purple-900 text-purple-800 dark:text-purple-200 px-3 py-1 rounded-full">Python</span>
+                                <span class="text-xs bg-purple-100 dark:bg-purple-900 text-purple-800 dark:text-purple-200 px-3 py-1 rounded-full">Statistics</span>
+                                <span class="text-xs bg-purple-100 dark:bg-purple-900 text-purple-800 dark:text-purple-200 px-3 py-1 rounded-full">Power BI</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 교육 섹션 -->
+        <section id="education" class="py-20 px-4 bg-white dark:bg-gray-800">
+            <div class="max-w-5xl mx-auto">
+                <h2 class="text-4xl font-bold mb-12 text-center fade-in">학력 및 자격</h2>
+
+                <div class="space-y-6">
+                    <!-- 학력 1 -->
+                    <div class="bg-gray-50 dark:bg-gray-700 p-8 rounded-lg fade-in">
+                        <h3 class="text-xl font-bold mb-2 text-gray-900 dark:text-white">데이터 과학 석사</h3>
+                        <p class="text-blue-600 font-semibold mb-2">서울대학교</p>
+                        <p class="text-gray-700 dark:text-gray-300">2018 - 2020</p>
+                    </div>
+
+                    <!-- 학력 2 -->
+                    <div class="bg-gray-50 dark:bg-gray-700 p-8 rounded-lg fade-in">
+                        <h3 class="text-xl font-bold mb-2 text-gray-900 dark:text-white">통계학 학사</h3>
+                        <p class="text-indigo-600 font-semibold mb-2">경희대학교</p>
+                        <p class="text-gray-700 dark:text-gray-300">2014 - 2018</p>
+                    </div>
+
+                    <!-- 자격증 -->
+                    <div class="bg-gray-50 dark:bg-gray-700 p-8 rounded-lg fade-in">
+                        <h3 class="text-xl font-bold mb-4 text-gray-900 dark:text-white">자격증</h3>
+                        <ul class="text-gray-700 dark:text-gray-300 space-y-2">
+                            <li>• 빅데이터 분석 전문가(BDA) - 2021</li>
+                            <li>• Tableau Desktop Specialist - 2022</li>
+                            <li>• Google Analytics Certification - 2020</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 연락처/SNS 섹션 -->
+        <section id="contact" class="py-20 px-4 bg-gray-50 dark:bg-gray-900">
+            <div class="max-w-4xl mx-auto">
+                <h2 class="text-4xl font-bold mb-12 text-center fade-in">연락처</h2>
+
+                <!-- 연락 정보 -->
+                <div class="bg-white dark:bg-gray-800 p-8 rounded-lg shadow-lg mb-12 fade-in">
+                    <div class="space-y-6">
+                        <div class="flex items-center space-x-4">
+                            <div class="text-2xl text-blue-600">✉️</div>
+                            <div>
+                                <p class="text-gray-600 dark:text-gray-400 text-sm">이메일</p>
+                                <a href="mailto:sujin.lee@example.com" class="text-lg font-semibold text-gray-900 dark:text-white hover:text-blue-600 transition">
+                                    sujin.lee@example.com
+                                </a>
+                            </div>
+                        </div>
+                        <div class="flex items-center space-x-4">
+                            <div class="text-2xl">📱</div>
+                            <div>
+                                <p class="text-gray-600 dark:text-gray-400 text-sm">전화</p>
+                                <a href="tel:+82-10-1234-5678" class="text-lg font-semibold text-gray-900 dark:text-white hover:text-blue-600 transition">
+                                    +82-10-1234-5678
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- SNS 링크 섹션 -->
+                <div class="fade-in">
+                    <h3 class="text-2xl font-bold mb-8 text-center text-gray-900 dark:text-white">SNS</h3>
+                    <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-6 gap-4">
+                        <!-- GitHub -->
+                        <a href="https://github.com" target="_blank" rel="noopener noreferrer"
+                           class="flex flex-col items-center justify-center p-6 bg-white dark:bg-gray-800 rounded-lg shadow hover:shadow-lg hover:scale-105 transition">
+                            <svg class="w-8 h-8 mb-2 text-gray-900 dark:text-white" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.6.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v 3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+                            </svg>
+                            <span class="text-sm font-semibold text-gray-900 dark:text-white">GitHub</span>
+                        </a>
+
+                        <!-- YouTube -->
+                        <a href="https://youtube.com" target="_blank" rel="noopener noreferrer"
+                           class="flex flex-col items-center justify-center p-6 bg-white dark:bg-gray-800 rounded-lg shadow hover:shadow-lg hover:scale-105 transition">
+                            <svg class="w-8 h-8 mb-2 text-red-600" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+                            </svg>
+                            <span class="text-sm font-semibold text-gray-900 dark:text-white">YouTube</span>
+                        </a>
+
+                        <!-- Instagram -->
+                        <a href="https://instagram.com" target="_blank" rel="noopener noreferrer"
+                           class="flex flex-col items-center justify-center p-6 bg-white dark:bg-gray-800 rounded-lg shadow hover:shadow-lg hover:scale-105 transition">
+                            <svg class="w-8 h-8 mb-2 text-pink-600" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm0 2.25c2.712 0 3.037.01 4.1.06 1.048.048 1.616.228 1.994.378.501.194.859.426 1.236.803.377.377.609.735.803 1.236.15.378.33.946.378 1.994.05 1.063.06 1.388.06 4.1s-.01 3.037-.06 4.1c-.048 1.048-.228 1.616-.378 1.994-.194.501-.426.859-.803 1.236-.377.377-.735.609-1.236.803-.378.15-.946.33-1.994.378-1.063.05-1.388.06-4.1.06s-3.037-.01-4.1-.06c-1.048-.048-1.616-.228-1.994-.378-.501-.194-.859-.426-1.236-.803-.377-.377-.609-.735-.803-1.236-.15-.378-.33-.946-.378-1.994-.05-1.063-.06-1.388-.06-4.1s.01-3.037.06-4.1c.048-1.048.228-1.616.378-1.994.194-.501.426-.859.803-1.236.377-.377.735-.609 1.236-.803.378-.15.946-.33 1.994-.378 1.063-.05 1.388-.06 4.1-.06zm0 3.84a5.91 5.91 0 100 11.82 5.91 5.91 0 000-11.82zm0 9.755a3.845 3.845 0 110-7.69 3.845 3.845 0 010 7.69zm6.406-9.755a1.38 1.38 0 11-2.76 0 1.38 1.38 0 012.76 0z"/>
+                            </svg>
+                            <span class="text-sm font-semibold text-gray-900 dark:text-white">Instagram</span>
+                        </a>
+
+                        <!-- LinkedIn -->
+                        <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer"
+                           class="flex flex-col items-center justify-center p-6 bg-white dark:bg-gray-800 rounded-lg shadow hover:shadow-lg hover:scale-105 transition">
+                            <svg class="w-8 h-8 mb-2 text-blue-700" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.225 0z"/>
+                            </svg>
+                            <span class="text-sm font-semibold text-gray-900 dark:text-white">LinkedIn</span>
+                        </a>
+
+                        <!-- Twitter -->
+                        <a href="https://twitter.com" target="_blank" rel="noopener noreferrer"
+                           class="flex flex-col items-center justify-center p-6 bg-white dark:bg-gray-800 rounded-lg shadow hover:shadow-lg hover:scale-105 transition">
+                            <svg class="w-8 h-8 mb-2 text-blue-400" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2s9 5 20 5a9.5 9.5 0 00-9-5.5c4.75 2.25 9 0 11-4s1-6.75-1-9.5a5.5 5.5 0 00-.5-.5z"/>
+                            </svg>
+                            <span class="text-sm font-semibold text-gray-900 dark:text-white">Twitter</span>
+                        </a>
+
+                        <!-- Blog -->
+                        <a href="https://blog.example.com" target="_blank" rel="noopener noreferrer"
+                           class="flex flex-col items-center justify-center p-6 bg-white dark:bg-gray-800 rounded-lg shadow hover:shadow-lg hover:scale-105 transition">
+                            <svg class="w-8 h-8 mb-2 text-orange-500" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M3 3h18v2H3V3zm0 4h18v2H3V7zm0 4h18v2H3v-2zm0 4h18v2H3v-2zm0 4h18v2H3v-2zm0 4h18v2H3v-2z"/>
+                            </svg>
+                            <span class="text-sm font-semibold text-gray-900 dark:text-white">Blog</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 푸터 -->
+    <footer class="bg-gray-900 dark:bg-black text-white py-8 px-4">
+        <div class="max-w-5xl mx-auto text-center">
+            <p class="text-gray-400">© 2024 이수진. All rights reserved.</p>
+            <p class="text-gray-500 text-sm mt-2">데이터 기반의 인사이트로 비즈니스 가치를 창출합니다.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
